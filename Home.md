@@ -1,0 +1,1 @@
+This is an information app about football. it works best with google chrome but if runned on internet explorer the wallpaper takes up the whole screen.The football movies button will bring you to the list of movies pulled down from the internet by the api.
